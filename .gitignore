@@ -1,0 +1,13 @@
+*
+#this is probably a terrible way to include folders but i dont care.
+!hypr
+!hypr/*
+!hypr/hyprland.conf.d/*
+!waybar
+!waybar/*
+!rofi
+!rofi/*
+!swaync
+!swaync/*
+!hyperenv.txt
+!.gitignore

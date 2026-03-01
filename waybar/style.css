@@ -1,0 +1,141 @@
+* {
+	font-family: "JetBrainsMono Nerd Font Propo";
+	font-weight: bold;
+	font-size: 16px;
+}
+#waybar {
+	background-color: rgba(17, 17, 27, 0.9);
+}
+
+#custom-launcher, #memory, #cpu, #temperature,
+#network, #workspaces, #privacy, #pulseaudio,
+#tray, #clock, #custom-notif, #custom-power {
+	margin: 2px 0;
+	padding: 0px 10px;
+}
+
+#custom-launcher {
+	margin-left: 10px;
+	color: #a619f8;
+}
+
+#network {
+	color: #89dceb;
+}
+
+#bluetooth {
+	margin-right: 2px;
+	color: #129de8;
+}
+
+#memory {
+	color: #fab387;
+}
+
+#cpu {
+	color: #c57085;
+}
+
+#temperature {
+	color: #f04c6f;
+}
+
+#temperature.critical {
+	border-radius: 5px;
+	animation: critical-blinking 4s ease-in 0s infinite;
+}
+
+@keyframes critical-blinking {
+	0% {
+		color: #f04c6f;;
+		background: transparent;
+	}
+
+	50% {
+		color: #fff;
+		background: #e41212;
+	}
+
+	100% {
+		color: #f04c6f;
+		background: transparent;
+	}
+}
+
+#workspaces {
+	background: #11111b;
+	border-radius: 32px;
+	padding: 0;
+}
+
+#workspaces button {
+	color: #e276de;
+	background: #11111b;
+	margin: 0;
+	border-radius: 32px;
+	animation: workspacebuttons-inactive 0.3s ease-in-out forwards;
+}
+#workspaces button.hover {
+	background: #11111b;
+}
+
+#workspaces button.active {
+	color: black;
+	background: #ebebf8;
+	animation: workspacebuttons-active 0.3s ease-in-out forwards;
+}
+
+@keyframes workspacebuttons-active {
+
+	0% {
+		color: #e276de;
+		background: #11111b;
+		min-width: 10px;
+	}
+
+	100% {
+		color: black;
+		background: #ebebf8;;
+		min-width: 30px;
+	}
+}
+
+@keyframes workspacebuttons-inactive {
+
+	0% {
+		color: black;
+		background: #ebebf8;;
+		min-width: 30px;
+	}
+
+	100% {
+		color: #e276de;
+		background: #11111b;
+		min-width: 10px;
+	}	
+}
+
+#privacy, #tray {
+	color: #d134af;
+	opacity: 1;
+}
+
+#tray menu {
+	background: rgba(79, 34, 114, 0.602);
+}
+
+#pulseaudio {
+	color: #94e2d5;
+}
+
+#clock {
+	color: #f558c1;
+}
+#custom-notif {
+	color:#dc8a43;
+}
+
+#custom-power {
+	margin-right: 10px;
+	color: #fa6068;
+}
